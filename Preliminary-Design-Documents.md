@@ -1,0 +1,11 @@
+Design mockups done on paper from our initial design session:
+
+![](https://hqpipw-ch3302.files.1drv.com/y3mBldNubzpMmas1Ww1VNPFevJ_1YdaLAMvjfCcDW_xOqHsqihqPF19JMbKE_EFFBB-gDbLpAaX5dLXw2akog5ahaR00zgN7MP3Z7jrkjydFqH6jIrudBhebqjCWwKE3NlfJ06MaW1vyXh6di7DB3ejY24FHYUdOGH0YfhkQeqdMd8?width=495&height=660&cropmode=none)
+
+![](https://hapipw-ch3302.files.1drv.com/y3mmJaruHQdwjBnuahbUDYXcaKcgokJXY8vzGEmbhpn1xuCMLDq7w-YE672F4COQereIq9ivYO4rBkfrq6vbYP34dAGuNg_cdXig8Ic78weHEzcnGlZ24Mix6x81w7BcrUHidxoYx11kgmozIYopzZTj9FR_pRCRPv7wzvlTO7xzpY?width=660&height=495&cropmode=none)
+
+![](https://hwpipw-ch3302.files.1drv.com/y3msxoKDVZhg_6ZiRX9ck03h7LUJm7og7Hp_M4pT3QtgH9lD139C2WWyKIaBex34CH2E3dliuSY8WLpbYKz9UReT8Q_lWiPA-1arN0g6C0ftvTVFxHf1uKmleRGFcLQ2VxwkAi6eST_sagb_gBMJDYFSg?width=660&height=880&cropmode=none)
+
+![](https://gwpipw-ch3302.files.1drv.com/y3mpNSvXM71g3k6rSGb3N4OIUXnhizU5baciUxmWBtHNm1RdjOGbBdEQHjba7C0CUWnVrV8WF8aNbTE03GA0-pGlWrw_goIlZ2qsHZDXFTxpKWHr0AKb6TW4wV1_rzQO1XOniHPVanP7tYFtnjTRmcZYA?width=660&height=880&cropmode=none)
+
+![](https://ggpipw-ch3302.files.1drv.com/y3m-aIQPvLlfWW6B3squkE9rDTzZwssLlMLI01kHjA-wIkWLX1pW8ad5esTiMG8aTGfh9AzERb98lZUSpihfeT5LQs4uUFbYU5AU2B2ZnaDK3g9ghEJy5OS2SyvXmXo_sEHhwXXeSOaLyxpZTJIjvFBV-Ph1ze_tX9r_CRFOSPKMek?width=660&height=495&cropmode=none)
