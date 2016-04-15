@@ -1,14 +1,3 @@
-	                Week 1/Initial	  Week 2	    Week 3
-Yes, M	                5	          10	            23
-No, M	                2	          4	            8
-Yes, F	                0	          1	            5
-No, F	                0	          1	            3
-Yes, Total	        5	          11	            28
-No, Total	        2	          5	            11
+We've been conducting research with questions and design mock-ups and prototypes in order to gauge user interest in the product. This table summarizes our current results as of the Week 3 sprint review (4/14)
 
-	                Week 1/Initial	  Week 2	    Week 3
-% interest, M	        71.43%	          71.43%	    74.19%
-% interest, F	        0.00%	          50.00%	    62.50%
-
-	                Week 1/Initial	  Week 2	    Week 3
-% interest, Total	71.43%	          68.75%	    71.79%
+![](https://gwppka-ch3302.files.1drv.com/y3maropxR58pYbnzANpFgdLqipnxShXTlvmrQrprbztqU1g1VEr8EpNv6NcmX1KozQGJAOvIALLHs_k_Qmmt8oZs3Al5QxN-BYNm4wgXVU0uVCUl3YSY9MGhkEbmoxuqfGqzrgx4ea3fXLDJ-MaD9GNhQ?width=405&height=252&cropmode=none)
